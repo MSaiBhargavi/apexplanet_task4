@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Digital Space | Task 4</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        <span>✦</span> MySpace
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#todo">Tasks</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-title">WELCOME TO MY DIGITAL SPACE</p>
+
+        <h1>
+            Hi, I'm <span>Sai Bhargavi</span>
+        </h1>
+
+        <h2>Web Developer & Creative Learner</h2>
+
+        <p>
+            I create beautiful, responsive and interactive websites
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">View My Work</a>
+            <a href="#contact" class="secondary-btn">Contact Me</a>
+        </div>
+
+    </div>
+
+    <div class="hero-card">
+
+        <div class="profile-circle">
+            👩‍💻
+        </div>
+
+        <h3>Frontend Developer</h3>
+
+        <p>
+            HTML • CSS • JavaScript
+        </p>
+
+        <div class="skills-mini">
+            <span>Creative</span>
+            <span>Responsive</span>
+            <span>Interactive</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section">
+
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <h3>Turning ideas into interactive experiences.</h3>
+
+            <p>
+                I am a passionate learner interested in web development
+                and modern technologies. I enjoy creating websites that
+                are simple, attractive and easy to use.
+            </p>
+
+            <p>
+                This Task 4 project demonstrates my ability to combine
+                HTML, CSS and JavaScript to create functional web applications.
+            </p>
+
+        </div>
+
+        <div class="skills-box">
+
+            <h3>My Skills</h3>
+
+            <div class="skill">
+                <div>
+                    <span>HTML</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:90%"></span>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div>
+                    <span>CSS</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:85%"></span>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div>
+                    <span>JavaScript</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress">
+                    <span style="width:75%"></span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section projects-section">
+
+    <div class="section-heading">
+        <p>MY WORK</p>
+        <h2>Projects</h2>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+
+            <div class="project-icon">🌐</div>
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+                A responsive portfolio website showcasing skills,
+                projects and contact information.
+            </p>
+
+            <span>HTML • CSS • JavaScript</span>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-icon">📝</div>
+
+            <h3>Smart Task Manager</h3>
+
+            <p>
+                A task management application that saves tasks
+                permanently using browser local storage.
+            </p>
+
+            <span>JavaScript • LocalStorage</span>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-icon">🛍️</div>
+
+            <h3>Product Explorer</h3>
+
+            <p>
+                An interactive product listing page with category
+                filters, price filters and sorting.
+            </p>
+
+            <span>HTML • CSS • JavaScript</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TODO APP ================= -->
+
+<section id="todo" class="section todo-section">
+
+    <div class="section-heading">
+        <p>PRODUCTIVITY TOOL</p>
+        <h2>My Task Manager</h2>
+    </div>
+
+    <div class="todo-container">
+
+        <div class="todo-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+            >
+
+            <button onclick="addTask()">
+                + Add Task
+            </button>
+
+        </div>
+
+        <div class="task-info">
+
+            <span>
+                Total Tasks:
+                <b id="totalTasks">0</b>
+            </span>
+
+            <span>
+                Completed:
+                <b id="completedTasks">0</b>
+            </span>
+
+            <button class="clear-btn" onclick="clearCompleted()">
+                Clear Completed
+            </button>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section id="products" class="section">
+
+    <div class="section-heading">
+        <p>EXPLORE COLLECTION</p>
+        <h2>Product Explorer</h2>
+    </div>
+
+
+    <div class="filter-container">
+
+        <div class="filter-group">
+
+            <label>Category</label>
+
+            <select id="categoryFilter" onchange="filterProducts()">
+
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="accessories">Accessories</option>
+                <option value="home">Home</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter-group">
+
+            <label>Maximum Price</label>
+
+            <select id="priceFilter" onchange="filterProducts()">
+
+                <option value="all">Any Price</option>
+                <option value="50">Under ₹50</option>
+                <option value="100">Under ₹100</option>
+                <option value="500">Under ₹500</option>
+                <option value="1000">Under ₹1000</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter-group">
+
+            <label>Sort By</label>
+
+            <select id="sortFilter" onchange="filterProducts()">
+
+                <option value="default">Featured</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="rating">Highest Rating</option>
+                <option value="name">Name A-Z</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div id="productGrid" class="product-grid"></div>
+
+    <p id="noProducts" class="no-products">
+        No products found.
+    </p>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="section contact-section">
+
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's Connect</h3>
+
+            <p>
+                Have a project idea or want to collaborate?
+                Feel free to send me a message.
+            </p>
+
+            <div class="contact-item">
+                📧
+                <span>mareddysaibhargavibhargavi@gmail.com</span>
+            </div>
+
+            <div class="contact-item">
+                📍
+                <span>Andhra Pradesh, India</span>
+            </div>
+
+        </div>
+
+
+        <form onsubmit="sendMessage(event)" class="contact-form">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" class="primary-btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        ✦ MySpace
+    </div>
+
+    <p>
+        Designed & Developed using HTML, CSS & JavaScript
+    </p>
+
+    <p>
+        © 2026 My Digital Space. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
